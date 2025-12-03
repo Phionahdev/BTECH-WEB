@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BTECH Interactive Website</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(90deg, #004aad, #00a6fb);
+      padding: 20px;
+      text-align: center;
+      color: white;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #003a7d;
+    }
+
+    nav a {
+      color: white;
+      padding: 15px 20px;
+      text-decoration: none;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: #005ecb;
+      border-radius: 5px;
+    }
+
+    .hero {
+      height: 400px;
+      background: url('https://images.unsplash.com/photo-1521791055366-0d553872125f') center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 10px black;
+      font-size: 40px;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .container {
+      padding: 40px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #004aad;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>WELCOME TO BTECH</h1>
+  <p>Your Interactive Learning Platform</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#courses">Courses</a>
+  <a href="#about">About</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+  Explore Technology. Learn. Grow.
+</section>
+
+<div class="container" id="courses">
+  <div class="card">
+    <h2>Web Development</h2>
+    <p>Learn HTML, CSS, JavaScript and build modern websites.</p>
+  </div>
+  <div class="card">
+    <h2>Networking</h2>
+    <p>Understand network configuration and cybersecurity basics.</p>
+  </div>
+  <div class="card">
+    <h2>Database Management</h2>
+    <p>Master MySQL, SQL Server, and data handling.</p>
+  </div>
+  <div class="card">
+    <h2>Mobile App Development</h2>
+    <p>Create Android applications with modern tools.</p>
+  </div>
+</div>
+
+<footer>
+  © 2025 BTECH | Interactive IT Learning
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BTECH | Contact Us</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0a1a2f;
+            color: white;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 50px auto;
+            background: #11253f;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.2);
+        }
+
+        h2 {
+            text-align: center;
+            color: #00eaff;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .contact-box {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .left, .right {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            background: #0d2036;
+            border: 1px solid #00eaff;
+            border-radius: 6px;
+            color: white;
+            font-size: 15px;
+        }
+
+        textarea {
+            height: 150px;
+            resize: none;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            background: #00eaff;
+            color: #012233;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        button:hover {
+            background: #00c7e0;
+            transform: scale(1.05);
+        }
+
+        .info h3 {
+            color: #00eaff;
+        }
+
+        .info p {
+            margin: 8px 0;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Contact Us</h2>
+
+        <div class="contact-box">
+
+            <!-- LEFT SIDE (FORM) -->
+            <div class="left">
+                <form>
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <input type="text" placeholder="Phone Number" required>
+                    <textarea placeholder="Your Message..." required></textarea>
+
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+
+            <!-- RIGHT SIDE (INFO) -->
+            <div class="right info">
+                <h3>Our Contact Information</h3>
+                <p><strong>📍 Address:</strong> Kigali, Rwanda</p>
+                <p><strong>📞 Phone:</strong> +250 788 000 000</p>
+                <p><strong>📧 Email:</strong> support@btech.com</p>
+                <p><strong>🌐 Website:</strong> www.btech.com</p>
+                <br>
+                <p>Feel free to send us a message anytime.  
+                Our team will respond within 24 hours.</p>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
