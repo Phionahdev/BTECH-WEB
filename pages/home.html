@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -11,15 +12,24 @@
       box-sizing: border-box;
       font-family: Arial, sans-serif;
     }
+    .top-part {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
 
     body {
       background: #f4f4f4;
       color: #333;
     }
 
+    #contact, #about, #courses , #home{
+      padding-top: 120px;
+    }
+
     header {
       background: linear-gradient(90deg, #004aad, #00a6fb);
-      padding: 20px;
+      padding: 5px;
       text-align: center;
       color: white;
     }
@@ -32,9 +42,9 @@
 
     nav a {
       color: white;
-      padding: 15px 20px;
+      padding: 3px 5px;
       text-decoration: none;
-      font-size: 18px;
+      font-size: 12px;
       transition: 0.3s;
     }
 
@@ -67,13 +77,13 @@
       background: white;
       padding: 20px;
       border-radius: 10px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
       transition: 0.3s;
     }
 
     .card:hover {
       transform: scale(1.05);
-      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
     }
 
     footer {
@@ -85,46 +95,198 @@
     }
   </style>
 </head>
+
 <body>
+  <div class="top-part">
+    <header>
+      <h3>WELCOME TO BTECH By Phionah</h3>
+      <p>Your Interactive Learning Platform</p>
+    </header>
 
-<header>
-  <h1>WELCOME TO BTECH By Phionah</h1>
-  <p>Your Interactive Learning Platform</p>
-</header>
-
-<nav>
-  <a href="#home">Home</a>
-  <a href="#courses">Courses</a>
-  <a href="about.html">About</a>
-  <a href="contactus.html">Contact</a>
-</nav>
-
-<section class="hero" id="home">
-  Explore Technology. Learn. Grow.
-</section>
-
-<div class="container" id="courses">
-  <div class="card">
-    <h2>Web Development</h2>
-    <p>Learn HTML, CSS, JavaScript and build modern websites.</p>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#courses">Courses</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </div>
-  <div class="card">
-    <h2>Networking</h2>
-    <p>Understand network configuration and cybersecurity basics.</p>
-  </div>
-  <div class="card">
-    <h2>Database Management</h2>
-    <p>Master MySQL, SQL Server, and data handling.</p>
-  </div>
-  <div class="card">
-    <h2>Mobile App Development</h2>
-    <p>Create Android applications with modern tools.</p>
-  </div>
-</div>
+  <section class="hero" id="home">
+    Explore Technology. Learn. Grow.
+  </section>
+  <section>
+    <div class="container" id="courses">
+      <div class="card">
+        <h2>Web Development</h2>
+        <p>Learn HTML, CSS, JavaScript and build modern websites.</p>
+      </div>
+      <div class="card">
+        <h2>Networking</h2>
+        <p>Understand network configuration and cybersecurity basics.</p>
+      </div>
+      <div class="card">
+        <h2>Database Management</h2>
+        <p>Master MySQL, SQL Server, and data handling.</p>
+      </div>
+      <div class="card">
+        <h2>Mobile App Development</h2>
+        <p>Create Android applications with modern tools.</p>
+      </div>
+    </div>
+  </section>
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about-section">
+    <div class="about-container">
+      <div class="about-text">
+        <h2>About BTECH</h2>
+        <p>
+          BTECH is an innovative learning platform designed to empower students with practical IT skills.
+          Our mission is to connect learners with modern technology, hands-on projects, and expert guidance
+          to help them grow professionally in the field of IT.
+        </p>
+        <ul class="features">
+          <li>💻 Learn Web & App Developmenty </li>
+          <li>🔒 Understand Networking & Cybersecurity</li>
+          <li>📊 Database Managements & Analytics</li>
+          <li>🤝 Connect with IT Comunity & Mentors</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <!-- CONTACT US SECTION -->
+  <section id="contact" class="contact-section">
+    <div class="contact-container">
+      <h2>Contact Us</h2>
+      <p>Have questions or want to get in touch? Fill out the form below and we’ll get back to you soon!</p>
 
-<footer>
-  © 2025 BTECH | Interactive IT Learning
-</footer>
+      <div class="contact-box">
+        <!-- Contact Form -->
+        <div class="contact-form">
+          <form>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="text" placeholder="Phone Number" required>
+            <textarea placeholder="Your Message..." required></textarea>
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+          <h3>Our Contact Information</h3>
+          <p>📍 Address: Kigali, Rwanda</p>
+          <p>📞 Phone: +250 788 000 000</p>
+          <p>📧 Email: support@btech.com</p>
+          <p>🌐 Website: www.btech.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CSS -->
+  <style>
+    .contact-section {
+      background: #0f1724;
+      color: #f0f0f0;
+      padding: 80px 20px;
+    }
+
+    .contact-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .contact-container h2 {
+      color: #06b6d4;
+      font-size: 36px;
+      margin-bottom: 10px;
+    }
+
+    .contact-container p {
+      font-size: 18px;
+      margin-bottom: 40px;
+    }
+
+    .contact-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      justify-content: center;
+    }
+
+    .contact-form,
+    .contact-info {
+      flex: 1;
+      min-width: 300px;
+      background: #11253f;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 10px;
+      border: 1px solid #06b6d4;
+      border-radius: 6px;
+      background: #0d2036;
+      color: white;
+      font-size: 15px;
+    }
+
+    .contact-form textarea {
+      resize: none;
+      height: 150px;
+    }
+
+    .contact-form button {
+      width: 100%;
+      margin-top: 15px;
+      padding: 12px;
+      background: #06b6d4;
+      color: #012233;
+      font-weight: bold;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    .contact-form button:hover {
+      background: #04a0c0;
+      transform: scale(1.05);
+    }
+
+    .contact-info h3 {
+      color: #06b6d4;
+      margin-bottom: 20px;
+    }
+
+    .contact-info p {
+      margin: 8px 0;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .contact-box {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+
+
+
+
+  <footer>
+    © 2025 BTECH | Interactive IT Learning
+  </footer>
 
 </body>
+
 </html>

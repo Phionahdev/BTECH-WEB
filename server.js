@@ -12,11 +12,11 @@ app.get('/', (req, res) => {
     res.sendFile(path.join(__dirname, 'pages', 'home.html'));
 });
 
-app.get('/about', (req, res) => {
+app.get('#about', (req, res) => {
     res.sendFile(path.join(__dirname, 'pages', 'about.html'));
 });
 
-app.get('/contactus', (req, res) => {
+app.get('#contact', (req, res) => {
     res.sendFile(path.join(__dirname, 'pages', 'contactus.html'));
 });
 
