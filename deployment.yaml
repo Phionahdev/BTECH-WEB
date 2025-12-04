@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: node
-          image: node-app:latest
+          image: btech:dev
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 3000 
